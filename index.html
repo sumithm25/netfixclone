@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <h1 class="logo">MOVIEFLIX</h1>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">TV Shows</a>
+                <a href="#">Movies</a>
+                <a href="#">Popular</a>
+                <a href="#" onclick="logout()">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero" id="hero">
+        <div class="hero-content">
+            <h2 class="hero-title"></h2>
+            <p class="hero-overview"></p>
+            <div class="hero-buttons">
+                <button class="btn btn-play">▶ Play</button>
+                <button class="btn btn-info">ℹ More Info</button>
+            </div>
+        </div>
+        <div class="hero-fade"></div>
+    </div>
+
+    <div class="container">
+        <div class="row" id="trending"></div>
+        <div class="row" id="topRated"></div>
+        <div class="row" id="action"></div>
+        <div class="row" id="comedy"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
